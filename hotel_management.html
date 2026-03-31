@@ -1,82 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hotel Management Chatbot</title>
+    <title>Luxury Hotel Assistant | AI Management</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
     <div class="container">
         <div class="header">
             <div class="hotel-icon">
                 <i class="fas fa-hotel"></i>
             </div>
-            <h1>Luxury Hotel Assistant</h1>
-            <p class="subtitle">Experience seamless hotel management with our AI-powered chatbot. Handle reservations,
-                guest services, and room management with simple voice or text commands.</p>
+            <h1>Elite Hotel Concierge</h1>
+            <p class="subtitle">Elevating guest experiences through intuitive AI. Manage reservations, room services, and operations with our premium assistant.</p>
         </div>
-
+        
         <div class="features">
             <div class="feature">
                 <i class="fas fa-calendar-check"></i>
-                <h3>Reservation Management</h3>
-                <p>Book, modify, or cancel reservations with simple voice commands or text inputs.</p>
+                <h3>Smart Bookings</h3>
+                <p>Instant reservation management with natural language processing.</p>
             </div>
-
+            
             <div class="feature">
                 <i class="fas fa-concierge-bell"></i>
-                <h3>Room Service</h3>
-                <p>Handle guest requests for amenities, housekeeping, or food delivery.</p>
+                <h3>Premium Service</h3>
+                <p>Seamlessly handle housekeeping and gourmet dining requests.</p>
             </div>
-
+            
             <div class="feature">
-                <i class="fas fa-headset"></i>
-                <h3>24/7 Guest Support</h3>
-                <p>Provide instant answers to guest inquiries about hotel facilities and services.</p>
+                <i class="fas fa-gem"></i>
+                <h3>Elite Insights</h3>
+                <p>24/7 support for guests seeking unparalleled luxury facilities.</p>
             </div>
         </div>
     </div>
-
+    
     <div class="chatbot-container">
         <button class="chatbot-bubble">
-            <i class="fas fa-hotel"></i>
+            <i class="fas fa-comment-dots"></i>
         </button>
-
+        
         <div class="chat-window">
             <div class="chat-header">
                 <div class="hotel-logo">
-                    <i class="fas fa-building"></i>
-                    <h2>HOTEL MANAGEMENT ASSISTANT</h2>
+                    <i class="fas fa-gem"></i>
+                    <h2>ELITE CONCIERGE</h2>
                 </div>
                 <button class="close-btn">
                     <i class="fas fa-times"></i>
                 </button>
             </div>
-
+            
             <div class="message-container">
                 <div class="message bot-message">
-                    <p>Hello! I'm your hotel management assistant. How can I help you today?</p>
+                    <p>Welcome to Elite Concierge. How may I assist with your stay today?</p>
                     <div class="suggestions">
-                        <div class="suggestion" data-msg="Book a room">Book a room</div>
-                        <div class="suggestion" data-msg="Room service">Room service</div>
-                        <div class="suggestion" data-msg="Check availability">Check availability</div>
+                        <div class="suggestion" data-msg="Make a booking">Make a booking</div>
+                        <div class="suggestion" data-msg="Order dining">Order dining</div>
+                        <div class="suggestion" data-msg="Facilities">Facilities</div>
                     </div>
                 </div>
-
                 <div class="typing-indicator">
-                    <span></span>
-                    <span></span>
-                    <span></span>
+                    <span></span><span></span><span></span>
                 </div>
             </div>
-
+            
             <div class="input-container">
-                <input type="text" class="message-input" placeholder="Type your message...">
+                <input type="text" class="message-input" placeholder="How can we help?">
                 <button class="action-btn voice-btn" id="voice-btn">
                     <i class="fas fa-microphone"></i>
                 </button>
@@ -84,11 +77,10 @@
                     <i class="fas fa-paper-plane"></i>
                 </button>
             </div>
-
-            <div class="voice-status">Listening... Speak now</div>
+            <div class="voice-status">Listening...</div>
         </div>
     </div>
-
+    
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             const bubble = document.querySelector('.chatbot-bubble');
